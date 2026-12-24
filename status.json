@@ -1,9 +1,9 @@
 {
-  "checked_at_utc": "2026-12-23T18:24:52Z",
+  "checked_at_utc": "2026-12-24T01:01:01Z",
   "source_count": 4,
   "source_success_count": 4,
-  "candidate_count": 5129,
-  "working_count": 1,
+  "candidate_count": 6157,
+  "working_count": 12,
   "latency_limit_ms": 500,
   "probe": "HTTP CONNECT + verified TLS to example.com:443, browserleaks.com:443, claude.ai:443",
   "source_errors": []
